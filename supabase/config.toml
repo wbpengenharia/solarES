@@ -1,0 +1,31 @@
+project_id = "your-supabase-project-id"
+
+[functions.ai-weather-alert]
+verify_jwt = false
+
+[functions.ai-route-optimizer]
+verify_jwt = false
+
+[functions.ai-voice-assistant]
+verify_jwt = false
+
+[functions.ai-image-analysis]
+verify_jwt = false
+
+[functions.export-backup]
+verify_jwt = true
+
+# Formal notices can be submitted without a CRM account. The handler verifies
+# Turnstile (or a confirmed user) before using privileged RPCs.
+[functions.copyright-report]
+verify_jwt = false
+
+[functions.copyright-reconcile]
+verify_jwt = true
+
+[functions.content-asset]
+verify_jwt = false
+
+# Dedicated cron secret is checked by the handler; user JWTs cannot run this job.
+[functions.pre-renewal-notifications]
+verify_jwt = false

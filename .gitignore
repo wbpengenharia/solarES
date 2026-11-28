@@ -1,0 +1,252 @@
+# Environment variables & secrets (CRITICAL DEVSECOPS BLOCK)
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs & caches
+dist/
+dist-ssr/
+build/
+.output/
+.vite/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+.firecrawl/
+.tools/
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.user
+
+# Temporary / Lovable artifacts
+.lovable/
+
+graphify-out/
+.agents/
+
+
+.lovable/
+
+# =============================================================================
+# DevSecOps: Desktop Compilations, Binaries & Secret Protection (Zero-Trust)
+# =============================================================================
+# Environment & Secret Files (Prevents API key leaks)
+.env
+.env.*
+!.env.example
+*.secret
+*.pem
+*.key
+*.cert
+*.pfx
+*.p12
+credentials.json
+service-account*.json
+
+# Desktop Application Compilations & Builds (Electron / Tauri / PyInstaller)
+release/
+release_builds/
+dist-electron/
+win-unpacked/
+mac/
+linux/
+*.builder.cache/
+*.exe
+*.asar
+*.dmg
+*.apk
+*.aab
+*.msi
+*.app
+*.blockmap
+latest.yml
+latest-*.yml
+builder-debug.yml
+builder-effective-config.yaml
+
+# Web & General Build Outputs
+dist/
+dist-ssr/
+build/
+out/
+.output/
+.vite/
+.cache/
+
+# Dependencies & Package Managers
+node_modules/
+.pnpm-store/
+.yarn/
+__pycache__/
+*.pyc
+
+# IDEs & OS Files
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+# Archives & Bundles
+*.zip
+*.7z
+*.tar.gz
+*.rar
+
+
+# ==============================================================================
+# DEVSECOPS & INTELLECTUAL PROPERTY PROTECTION (1.Autorais Standard)
+# ==============================================================================
+
+# --- Executables, Binaries & Installers ---
+*.exe
+*.msi
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.bin
+*.dll
+*.so
+*.dylib
+*.iso
+*.img
+*.app
+*.asar
+*.blockmap
+latest.yml
+latest-*.yml
+builder-debug.yml
+builder-effective-config.yaml
+win-unpacked/
+mac/
+linux/
+release/
+release_builds/
+dist-release/
+dist-electron/
+
+# --- Build Outputs, Bundles & Distribution ---
+dist/
+dist-*/
+build/
+out/
+.output/
+target/
+*.builder.cache/
+
+# --- Reverse Engineering Protection & Code Mapping ---
+*.map
+*.js.map
+*.css.map
+*.ts.map
+
+# --- Bytecode, Intermediate & Compiler Caches ---
+__pycache__/
+*.py[cod]
+*.class
+*.class
+*.jar
+*.war
+*.ear
+*.aar
+*.keystore
+*.jks
+
+# --- Secrets, API Keys, Tokens & Private Credentials ---
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!*.env.example
+!*.env.template
+*.secret
+*.pem
+*.key
+*.cert
+*.pkcs12
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+*credentials*.json
+service-account*.json
+google-services.json
+GoogleService-Info.plist
+tokens.json
+*.token
+*.session
+*.cookies
+
+# --- Local Databases, Storage & Caches ---
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+.storage/
+*.enc
+*.finmaster.enc
+
+# --- Client Documents, Contracts & Sensitive Reports ---
+*.pdf
+!docs/*.pdf
+!doc/*.pdf
+!references/*.pdf
+!specs/*.pdf
+input_pdfs/
+output_translated/
+
+# --- OS & IDE Leaks ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sublime-project
+*.sublime-workspace
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Archives & Compressed Packages ---
+*.zip
+*.7z
+*.tar.gz
+*.rar
